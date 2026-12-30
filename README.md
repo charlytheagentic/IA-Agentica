@@ -75,6 +75,7 @@ Biblioteca profesional de conocimiento y aplicaciones.
 | [Aplicaciones IA Servidor API Agéntico](05-Casos-de-Uso/IAG-C05-Aplicaciones-IA-Servidor-API-Ag%C3%A9ntico/README.md) |  |  |
 | [Agentes Generativos](06-Investigacion/IAG-I06-Agentes-Generativos/README.md) |  |  |
 | [Agentes IA Cambio en el Trabajo](06-Investigacion/IAG-I06-Agentes_IA_Cambio_en_el_Trabajo/README.md) |  |  |
+| [Brief Ejecutivo IA y Futuro del Trabajo](06-Investigacion/IAG-I06-Brief_Ejecutivo-IA_y_Futuro_del_Trabajo/README.md) |  |  |
 | [Sistema Multi Agente Para Investigación de Mercado](06-Investigacion/IAG-I06-Sistema-Multi-Agente-Para-Investigaci%C3%B3n-de-Mercado/README.md) |  |  |
 | [Preguntas Entrevistas Ingenieros IA](08-Recursos-Educativos/IAG-E08-Entrevistas-Ingenieros-IA/README.md) |  |  |
 | [Recursos](08-Recursos-Educativos/IAG-E08-Recursos/README.md) |  |  |
